@@ -159,7 +159,7 @@ for new articles.
 
 ### Data model (Sheet, auto-created on first run)
 
-- `Articles`: Keyword, Title, Source, PubDate, Url, FirstSeenDate, Summary,
+- `Articles`: Keyword, Title, Source, PubDate, Url, FirstSeenDate, Summary, and
   Notes (`Url` is the resolved real publisher URL, not the Google News
   redirect link; `Keyword` must match a `KEYWORDS` entry exactly,
   case-sensitive, or the web app won't group that row under any sidebar
