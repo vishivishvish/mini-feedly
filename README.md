@@ -136,7 +136,7 @@ for new articles.
 2. Edit the `KEYWORDS` array in `mini-feedly.gs` to the topics you want
    tracked.
 3. Run `runDailyDigest` once manually to authorize permissions (external
-   requests, Sheets, send email) - this also creates the backing
+   requests, Sheets, and send email) - this also creates the backing
    "mini-feedly Data" Sheet on first run and stores its ID in this script's
    Script Properties.
 4. **Project Settings > Time zone** -> set to `Asia/Kolkata` (the modern
